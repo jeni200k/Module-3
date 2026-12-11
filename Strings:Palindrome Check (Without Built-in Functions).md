@@ -13,8 +13,11 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-Add code here
+<img width="900" height="350" alt="google_palindrome_check" src="https://github.com/user-attachments/assets/ead8fc6c-4cd5-46fc-85d9-2157e2793753" />
+
 
 ## Output
+<img width="1411" height="967" alt="Screenshot 2026-12-11 201627" src="https://github.com/user-attachments/assets/13ee59ec-d1a3-45f6-92a4-678021d564a6" />
 
 ## Result
+Thus, the program reverses "google" using slicing and checks whether it is a palindrome.
